@@ -1,5 +1,7 @@
 # BoringMusic
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/55e05ad7-1982-4652-bf03-eae11aed0410" />
+
 A lightweight, single-file, self-hosted web music library and audio player powered by PHP, SQLite, and vanilla JavaScript.
 
 ## Features
